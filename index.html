@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeWars Solutions - 300 Points Challenge</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            padding: 40px;
+        }
+        
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+        
+        .progress {
+            background: #f0f0f0;
+            border-radius: 20px;
+            height: 40px;
+            margin-bottom: 40px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .progress-bar {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            height: 100%;
+            width: 0%;
+            transition: width 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+        }
+        
+        .section-points {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        
+        .kata {
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .kata:hover {
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transform: translateY(-2px);
+        }
+        
+        .kata-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .kata-title {
+            color: #333;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        
+        .kata-level {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        
+        .kata-description {
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .kata-link {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .kata-link:hover {
+            text-decoration: underline;
+        }
+        
+        pre {
+            background: #2d2d2d;
+            color: #f8f8f8;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        code {
+            font-family: 'Courier New', monospace;
+        }
+        
+        .solved {
+            border-left-color: #4caf50;
+        }
+        
+        .solved .kata-level {
+            background: #4caf50;
+        }
+        
+        .test-button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 10px;
+            transition: background 0.3s ease;
+        }
+        
+        .test-button:hover {
+            background: #764ba2;
+        }
+        
+        .test-output {
+            background: #f0f0f0;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏆 CodeWars Challenge - 300 Points</h1>
+        <p class="subtitle">Solutions ES6+ JavaScript</p>
+        
+        <div class="progress">
+            <div class="progress-bar" id="progressBar">0 / 300 Points</div>
+        </div>
+        
+        <!-- ============================================ -->
+        <!-- SECTION 1: Problèmes Présélectionnés (150 points) -->
+        <!-- ============================================ -->
+        <div class="section">
+            <div class="section-header">
+                <h2 class="section-title">📋 Problèmes Présélectionnés</h2>
+                <span class="section-points">0 / 150 points</span>
+            </div>
+            
+            <!-- Kata Template - À dupliquer pour chaque problème -->
+            <div class="kata">
+                <div class="kata-header">
+                    <h3 class="kata-title">Problème #1 - [Nom du Kata]</h3>
+                    <span class="kata-level">8 kyu (2 pts)</span>
+                </div>
+                <p class="kata-description">
+                    Description du problème ici...
+                </p>
+                <a href="#" class="kata-link" target="_blank">🔗 Lien CodeWars</a>
+                <pre><code>// Solution
+function solution() {
+    // Votre code ici
+}
+
+// Tests
+console.log(solution()); // Expected output</code></pre>
+                <button class="test-button" onclick="testKata1()">▶️ Tester</button>
+                <div class="test-output" id="output1"></div>
+            </div>
+            
+            <!-- Ajouter d'autres katas ici (75 au total pour 150 points) -->
+            
+        </div>
+        
+        <!-- ============================================ -->
+        <!-- SECTION 2: Problèmes Flexibles (150 points) -->
+        <!-- ============================================ -->
+        <div class="section">
+            <div class="section-header">
+                <h2 class="section-title">🎯 Problèmes Flexibles</h2>
+                <span class="section-points">0 / 150 points</span>
+            </div>
+            
+            <div class="kata">
+                <div class="kata-header">
+                    <h3 class="kata-title">Problème Flexible #1</h3>
+                    <span class="kata-level">Niveau à définir</span>
+                </div>
+                <p class="kata-description">
+                    Choisissez librement vos problèmes selon la difficulté souhaitée:<br>
+                    • 8 kyu = 2 points<br>
+                    • 7 kyu = 8 points<br>
+                    • 6 kyu = 32 points<br>
+                    • 5 kyu = 128 points
+                </p>
+                <a href="#" class="kata-link" target="_blank">🔗 Lien CodeWars</a>
+                <pre><code>// Solution
+function solution() {
+    // Votre code ici
+}</code></pre>
+            </div>
+            
+            <!-- Ajouter d'autres katas flexibles ici -->
+            
+        </div>
+    </div>
+    
+    <script>
+        // Fonction pour mettre à jour la barre de progression
+        function updateProgress() {
+            const totalPoints = 300;
+            let currentPoints = 0;
+            
+            // Calculer les points (à implémenter selon les katas résolus)
+            
+            const percentage = (currentPoints / totalPoints) * 100;
+            const progressBar = document.getElementById('progressBar');
+            progressBar.style.width = percentage + '%';
+            progressBar.textContent = currentPoints + ' / ' + totalPoints + ' Points';
+        }
+        
+        // Exemple de fonction de test pour le Kata 1
+        function testKata1() {
+            const output = document.getElementById('output1');
+            output.style.display = 'block';
+            
+            try {
+                // Ajouter vos tests ici
+                output.innerHTML = '<strong>✅ Tests réussis!</strong><br>Résultat: ...';
+                output.style.color = 'green';
+            } catch (error) {
+                output.innerHTML = '<strong>❌ Erreur:</strong><br>' + error.message;
+                output.style.color = 'red';
+            }
+        }
+        
+        // Initialiser la progression
+        updateProgress();
+        
+        // ============================================
+        // Ajoutez vos solutions JavaScript ici
+        // ============================================
+        
+    </script>
+</body>
+</html>
